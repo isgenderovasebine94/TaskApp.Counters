@@ -1,0 +1,14 @@
+C:\Users\User\Desktop\TaskApp\TaskApp\bin\Debug\net10.0\TaskApp.exe
+C:\Users\User\Desktop\TaskApp\TaskApp\bin\Debug\net10.0\TaskApp.deps.json
+C:\Users\User\Desktop\TaskApp\TaskApp\bin\Debug\net10.0\TaskApp.runtimeconfig.json
+C:\Users\User\Desktop\TaskApp\TaskApp\bin\Debug\net10.0\TaskApp.dll
+C:\Users\User\Desktop\TaskApp\TaskApp\bin\Debug\net10.0\TaskApp.pdb
+C:\Users\User\Desktop\TaskApp\TaskApp\obj\Debug\net10.0\TaskApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\TaskApp\TaskApp\obj\Debug\net10.0\TaskApp.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\TaskApp\TaskApp\obj\Debug\net10.0\TaskApp.AssemblyInfo.cs
+C:\Users\User\Desktop\TaskApp\TaskApp\obj\Debug\net10.0\TaskApp.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\TaskApp\TaskApp\obj\Debug\net10.0\TaskApp.dll
+C:\Users\User\Desktop\TaskApp\TaskApp\obj\Debug\net10.0\refint\TaskApp.dll
+C:\Users\User\Desktop\TaskApp\TaskApp\obj\Debug\net10.0\TaskApp.pdb
+C:\Users\User\Desktop\TaskApp\TaskApp\obj\Debug\net10.0\TaskApp.genruntimeconfig.cache
+C:\Users\User\Desktop\TaskApp\TaskApp\obj\Debug\net10.0\ref\TaskApp.dll
